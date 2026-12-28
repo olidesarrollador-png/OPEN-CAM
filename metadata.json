@@ -1,0 +1,6 @@
+{
+  "name": "CineLog",
+  "description": "Cámara cinematográfica profesional con grabación LOG, LUTs en tiempo real, histogramas, emisión RTMP y soporte horizontal y vertical.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
